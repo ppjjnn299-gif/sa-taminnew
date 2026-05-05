@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بي كير - bcare.com.sa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#hero"><img src="https://bcare.com.sa/ar/media/logo/stores/1/bcare_logo.png" alt="بي كير"/></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#pricing">الأسعار</a></li>
+        <li><a href="#contact">اتصل بنا</a></li>
+        <li><a href="#dashboard">لوحة التحكم</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="فتح القائمة">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>بي كير - الشريك الأمثل في الرعاية الصحية</h1>
+        <p>نقدم أفضل حلول الرعاية الصحية بأحدث التقنيات لنضمن لك أفضل خدمة.</p>
+        <a href="#services" class="btn-primary">اكتشف خدماتنا</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://bcare.com.sa/media/wysiwyg/home/banner-1.png" alt="رعاية صحية محترفة" />
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="container">
+      <h2>خدماتنا</h2>
+      <div class="services-cards">
+        <div class="card">
+          <img src="https://bcare.com.sa/media/wysiwyg/home/icon-1.png" alt="خدمة 1" />
+          <h3>الاستشارات الطبية</h3>
+          <p>استشارات طبية عبر الإنترنت مع أفضل الأطباء المختصين.</p>
+        </div>
+        <div class="card">
+          <img src="https://bcare.com.sa/media/wysiwyg/home/icon-2.png" alt="خدمة 2" />
+          <h3>المواعيد الطبية</h3>
+          <p>حجز مواعيد طبية بسهولة وسرعة مع مراعاة احتياجاتك.</p>
+        </div>
+        <div class="card">
+          <img src="https://bcare.com.sa/media/wysiwyg/home/icon-3.png" alt="خدمة 3" />
+          <h3>الدعم المستمر</h3>
+          <p>دعم متواصل لجميع عملائنا لضمان استمرارية الخدمة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>من نحن</h2>
+      <p>بي كير هي منصة رائدة في تقديم حلول الرعاية الصحية المبتكرة التي تواكب أحدث التقنيات العالمية، هدفنا تقديم خدمات صحيّة متميزة تُسهل حياة المرضى وتدعم القطاع الصحي في المملكة.</p>
+      <img src="https://bcare.com.sa/media/wysiwyg/home/about-illustration.png" alt="حول بي كير" class="about-image" />
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2>الأسعار</h2>
+      <div class="pricing-cards">
+        <div class="card">
+          <h3>الخطة الأساسية</h3>
+          <p class="price">99 ريال / شهر</p>
+          <ul>
+            <li>استشارات طبية عبر الإنترنت</li>
+            <li>حجز مواعيد محدودة</li>
+            <li>دعم عبر البريد الإلكتروني</li>
+          </ul>
+          <a href="#contact" class="btn-secondary">اختر هذه الخطة</a>
+        </div>
+        <div class="card popular">
+          <h3>الخطة المتقدمة</h3>
+          <p class="price">199 ريال / شهر</p>
+          <ul>
+            <li>جميع مميزات الخطة الأساسية</li>
+            <li>حجز مواعيد غير محدودة</li>
+            <li>دعم عبر الهاتف والدردشة</li>
+          </ul>
+          <a href="#contact" class="btn-primary">اختر هذه الخطة</a>
+        </div>
+        <div class="card">
+          <h3>الخطة المميزة</h3>
+          <p class="price">299 ريال / شهر</p>
+          <ul>
+            <li>كل المميزات السابقة</li>
+            <li>استشارات متخصصة مع كبار الأطباء</li>
+            <li>دعم فني على مدار الساعة</li>
+          </ul>
+          <a href="#contact" class="btn-secondary">اختر هذه الخطة</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>اتصل بنا</h2>
+      <form action="#" method="post" class="contact-form">
+        <label for="name">الاسم الكامل</label>
+        <input type="text" id="name" name="name" placeholder="أدخل اسمك الكامل" required />
+
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+
+        <label for="message">رسالتك</label>
+        <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا" required></textarea>
+
+        <button type="submit" class="btn-primary">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="dashboard" class="dashboard">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="https://bcare.com.sa/ar/media/logo/stores/1/bcare_logo.png" alt="لوحة بي كير" />
+        <h3>لوحة التحكم</h3>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#dashboard" class="active">الصفحة الرئيسية</a></li>
+          <li><a href="#users">المستخدمون</a></li>
+          <li><a href="#stats">الإحصائيات</a></li>
+          <li><a href="#tables">الجداول</a></li>
+          <li><a href="#charts">المخططات</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dashboard-main">
+      <section class="cards">
+        <article class="card">
+          <h4>المستخدمون</h4>
+          <p>1200</p>
+        </article>
+        <article class="card">
+          <h4>المواعيد</h4>
+          <p>320</p>
+        </article>
+        <article class="card">
+          <h4>الاستشارات</h4>
+          <p>840</p>
+        </article>
+        <article class="card">
+          <h4>الدعم الفني</h4>
+          <p>98%</p>
+        </article>
+      </section>
+
+      <section id="users" class="table-section">
+        <h3>المستخدمون الجدد</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>الاسم</th>
+              <th>البريد الإلكتروني</th>
+              <th>التاريخ</th>
+              <th>الحالة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>محمد الأحمد</td>
+              <td>mohamed@example.com</td>
+              <td>2024-05-10</td>
+              <td>نشط</td>
+            </tr>
+            <tr>
+              <td>سارة الزهراني</td>
+              <td>sarah.z@example.com</td>
+              <td>2024-05-08</td>
+              <td>غير نشط</td>
+            </tr>
+            <tr>
+              <td>خالد العمري</td>
+              <td>khaled.o@example.com</td>
+              <td>2024-05-06</td>
+              <td>نشط</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="stats" class="stats">
+        <h3>الإحصائيات</h3>
+        <div class="stats-cards">
+          <div class="stat-card">
+            <h4>النمو الشهري</h4>
+            <p>+15%</p>
+          </div>
+          <div class="stat-card">
+            <h4>رضا العملاء</h4>
+            <p>92%</p>
+          </div>
+          <div class="stat-card">
+            <h4>مستخدمون جدد</h4>
+            <p>230</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="charts" class="charts">
+        <h3>المخططات الوهمية</h3>
+        <div class="charts-container">
+          <div class="chart" id="chart1">مخطط 1 - وهمي</div>
+          <div class="chart" id="chart2">مخطط 2 - وهمي</div>
+          <div class="chart" id="chart3">مخطط 3 - وهمي</div>
+        </div>
+      </section>
+
+      <section id="tables" class="tables">
+        <h3>جداول البيانات الوهمية</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>المنتج</th>
+              <th>المبيعات</th>
+              <th>التقييم</th>
+              <th>الحالة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>خدمة 1</td>
+              <td>1250</td>
+              <td>4.5</td>
+              <td>فعال</td>
+            </tr>
+            <tr>
+              <td>خدمة 2</td>
+              <td>980</td>
+              <td>4.0</td>
+              <td>فعال</td>
+            </tr>
+            <tr>
+              <td>خدمة 3</td>
+              <td>745</td>
+              <td>3.8</td>
+              <td>غير فعال</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-section">
+        <img src="https://bcare.com.sa/ar/media/logo/stores/1/bcare_logo.png" alt="بي كير" class="footer-logo" />
+        <p>© 2024 بي كير. جميع الحقوق محفوظة.</p>
+      </div>
+      <div class="footer-section">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#pricing">الأسعار</a></li>
+          <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>تواصل معنا</h4>
+        <p>الهاتف: 920012345</p>
+        <p>البريد الإلكتروني: info@bcare.com.sa</p>
+        <p>العنوان: المملكة العربية السعودية</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
